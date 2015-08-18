@@ -57,10 +57,9 @@
 }
 ```
 
-**Include gale.js and jquery**
+**Include gale.js**
 
 ```
-<script src="jquery-1.11.3.min.js"></script>
 <script src="gale.js"></script>
 ```
 
